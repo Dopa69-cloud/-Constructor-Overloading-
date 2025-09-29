@@ -4,9 +4,6 @@
 
 # Experiment 13 – Constructor Overloading in C++
 
-**Student:** Rajendra Chaganti  
-**PRN:** 24070123150  
-**Batch:** B3  
 
 ---
 
